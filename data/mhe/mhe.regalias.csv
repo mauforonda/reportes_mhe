@@ -43,6 +43,7 @@ Beni,2011,5,May,05-May,1304208000000.0,Regalia,Regalia Compensatoria,Beni,1.8698
 Beni,2021,11,Nov,11-Nov,1635724800000.0,Regalia,Regalia Compensatoria,Beni,1.54845195
 Chuquisaca,2025,5,May,05-May,1746057600000.0,Regalia,Regalia Departamental,Chuquisaca,1.78811641
 Pando,2011,6,Jun,06-Jun,1306886400000.0,Regalia,Regalia Compensatoria,Pando,0.87949518
+Beni,2026,10,Oct,10-Oct,1790812800000.0,Regalia,Regalia Compensatoria,Beni,1.03132218
 Tarija,2006,1,Ene,01-Ene,1136073600000.0,Regalia,Regalia Departamental,Gran Chaco,
 Tarija,2025,2,Feb,02-Feb,1738368000000.0,Regalia,Regalia Departamental,Gran Chaco,2.94728007
 Cochabamba,2018,12,Dic,12-Dic,1543622400000.0,Regalia,Regalia Departamental,Cochabamba,1.02974536
@@ -206,6 +207,7 @@ Cochabamba,2021,11,Nov,11-Nov,1635724800000.0,Regalia,Regalia Departamental,Coch
 IDH,2018,9,Sep,09-Sep,1535760000000.0,IDH,IDH,IDH,96.250388
 TGN,2025,10,Oct,10-Oct,1759276800000.0,Participacion,Participacion TGN,TGN,7.45682411
 Beni,2023,7,Jul,07-Jul,1688169600000.0,Regalia,Regalia Compensatoria,Beni,1.30689316
+Santa Cruz,2026,11,Nov,11-Nov,1793491200000.0,Regalia,Regalia Departamental,Santa Cruz,8.05607983
 Cochabamba,2010,9,Sep,09-Sep,1283299200000.0,Regalia,Regalia Departamental,Cochabamba,2.72057389
 Tarija,2018,5,May,05-May,1525132800000.0,Regalia,Regalia Departamental,Gran Chaco,6.53414352
 Tarija,2010,1,Ene,01-Ene,1262304000000.0,Regalia,Regalia Departamental,Tarija,8.75498962
@@ -380,6 +382,7 @@ TGN,2025,5,May,05-May,1746057600000.0,Participacion,Participacion TGN,TGN,6.7224
 TGN,2010,10,Oct,10-Oct,1285891200000.0,Participacion,Participacion TGN,TGN,18.80184483
 Tarija,2021,4,Abr,04-Abr,1617235200000.0,Regalia,Regalia Departamental,Gran Chaco,5.10659684
 Tarija,2024,4,Abr,04-Abr,1711929600000.0,Regalia,Regalia Departamental,Gran Chaco,3.59830715
+Pando,2026,10,Oct,10-Oct,1790812800000.0,Regalia,Regalia Compensatoria,Pando,0.51566109
 Tarija,2026,4,Abr,04-Abr,1775001600000.0,Regalia,Regalia Departamental,Gran Chaco,2.7186063
 Santa Cruz,2021,7,Jul,07-Jul,1625097600000.0,Regalia,Regalia Departamental,Santa Cruz,7.92098836
 IDH,2007,4,Abr,04-Abr,1175385600000.0,IDH,IDH,IDH,63.29827838
@@ -541,6 +544,7 @@ Tarija,2019,6,Jun,06-Jun,1559347200000.0,Regalia,Regalia Departamental,Gran Chac
 IDH,2006,10,Oct,10-Oct,1159660800000.0,IDH,IDH,IDH,64.08710497
 IDH,2012,2,Feb,02-Feb,1328054400000.0,IDH,IDH,IDH,132.195184
 Tarija,2010,6,Jun,06-Jun,1275350400000.0,Regalia,Regalia Departamental,Tarija,10.7946428
+Chuquisaca,2026,10,Oct,10-Oct,1790812800000.0,Regalia,Regalia Departamental,Chuquisaca,2.91911655
 Tarija,2024,8,Ago,08-Ago,1722470400000.0,Regalia,Regalia Departamental,Tarija,4.26507781
 Tarija,2024,9,Sep,09-Sep,1725148800000.0,Regalia,Regalia Departamental,Gran Chaco,3.25787547
 Tarija,2009,11,Nov,11-Nov,1257033600000.0,Regalia,Regalia Departamental,Gran Chaco,13.91427387
@@ -727,6 +731,7 @@ Tarija,2021,6,Jun,06-Jun,1622505600000.0,Regalia,Regalia Departamental,Tarija,5.
 TGN,2020,9,Sep,09-Sep,1598918400000.0,Participacion,Participacion TGN,TGN,11.78177186
 TGN,2006,7,Jul,07-Jul,1151712000000.0,Participacion,Participacion TGN,TGN,10.29925627
 TGN,2024,9,Sep,09-Sep,1725148800000.0,Participacion,Participacion TGN,TGN,9.98300581
+Cochabamba,2026,11,Nov,11-Nov,1793491200000.0,Regalia,Regalia Departamental,Cochabamba,0.41262418
 Tarija,2021,10,Oct,10-Oct,1633046400000.0,Regalia,Regalia Departamental,Tarija,7.08839474
 Tarija,2024,4,Abr,04-Abr,1711929600000.0,Regalia,Regalia Departamental,Tarija,4.39793096
 IDH,2010,4,Abr,04-Abr,1270080000000.0,IDH,IDH,IDH,65.316506
@@ -852,6 +857,7 @@ Santa Cruz,2021,2,Feb,02-Feb,1612137600000.0,Regalia,Regalia Departamental,Santa
 Tarija,2021,10,Oct,10-Oct,1633046400000.0,Regalia,Regalia Departamental,Gran Chaco,5.79959569
 Cochabamba,2006,2,Feb,02-Feb,1138752000000.0,Regalia,Regalia Departamental,Cochabamba,2.64444026
 IDH,2015,5,May,05-May,1430438400000.0,IDH,IDH,IDH,135.346606
+TGN,2026,11,Nov,11-Nov,1793491200000.0,Participacion,Participacion TGN,TGN,9.85223477
 IDH,2011,4,Abr,04-Abr,1301616000000.0,IDH,IDH,IDH,87.846884
 Chuquisaca,2025,11,Nov,11-Nov,1761955200000.0,Regalia,Regalia Departamental,Chuquisaca,2.10005225
 Santa Cruz,2013,9,Sep,09-Sep,1377993600000.0,Regalia,Regalia Departamental,Santa Cruz,16.91600027
@@ -969,6 +975,7 @@ Chuquisaca,2016,2,Feb,02-Feb,1454284800000.0,Regalia,Regalia Departamental,Chuqu
 Santa Cruz,2023,1,Ene,01-Ene,1672531200000.0,Regalia,Regalia Departamental,Santa Cruz,11.63662932
 Pando,2018,9,Sep,09-Sep,1535760000000.0,Regalia,Regalia Compensatoria,Pando,1.00260821
 Beni,2014,9,Sep,09-Sep,1409529600000.0,Regalia,Regalia Compensatoria,Beni,4.21840814
+Pando,2026,11,Nov,11-Nov,1793491200000.0,Regalia,Regalia Compensatoria,Pando,0.54734638
 Beni,2022,6,Jun,06-Jun,1654041600000.0,Regalia,Regalia Compensatoria,Beni,1.80958227
 IDH,2018,12,Dic,12-Dic,1543622400000.0,IDH,IDH,IDH,98.931194
 Tarija,2015,4,Abr,04-Abr,1427846400000.0,Regalia,Regalia Departamental,Tarija,18.20996864
@@ -1045,6 +1052,7 @@ Santa Cruz,2025,2,Feb,02-Feb,1738368000000.0,Regalia,Regalia Departamental,Santa
 TGN,2014,12,Dic,12-Dic,1417392000000.0,Participacion,Participacion TGN,TGN,36.51259448
 Santa Cruz,2012,2,Feb,02-Feb,1328054400000.0,Regalia,Regalia Departamental,Santa Cruz,9.35011057
 Santa Cruz,2011,3,Mar,03-Mar,1298937600000.0,Regalia,Regalia Departamental,Santa Cruz,5.98980979
+IDH,2026,10,Oct,10-Oct,1790812800000.0,IDH,IDH,IDH,49.503465
 Tarija,2018,11,Nov,11-Nov,1541030400000.0,Regalia,Regalia Departamental,Gran Chaco,8.41819878
 Pando,2016,8,Ago,08-Ago,1470009600000.0,Regalia,Regalia Compensatoria,Pando,0.39262619
 IDH,2019,3,Mar,03-Mar,1551398400000.0,IDH,IDH,IDH,60.884611
@@ -1347,6 +1355,7 @@ Tarija,2024,1,Ene,01-Ene,1704067200000.0,Regalia,Regalia Departamental,Tarija,5.
 Tarija,2006,3,Mar,03-Mar,1141171200000.0,Regalia,Regalia Departamental,Tarija,11.50579982
 Tarija,2011,2,Feb,02-Feb,1296518400000.0,Regalia,Regalia Departamental,Gran Chaco,10.52481015
 Pando,2023,2,Feb,02-Feb,1675209600000.0,Regalia,Regalia Compensatoria,Pando,0.82063297
+Beni,2026,11,Nov,11-Nov,1793491200000.0,Regalia,Regalia Compensatoria,Beni,1.09469275
 Tarija,2014,9,Sep,09-Sep,1409529600000.0,Regalia,Regalia Departamental,Tarija,25.62751487
 TGN,2019,12,Dic,12-Dic,1575158400000.0,Participacion,Participacion TGN,TGN,15.03298816
 Cochabamba,2010,10,Oct,10-Oct,1285891200000.0,Regalia,Regalia Departamental,Cochabamba,2.75466432
@@ -1575,9 +1584,11 @@ Tarija,2019,5,May,05-May,1556668800000.0,Regalia,Regalia Departamental,Gran Chac
 Beni,2017,2,Feb,02-Feb,1485907200000.0,Regalia,Regalia Compensatoria,Beni,1.53597142
 Beni,2006,7,Jul,07-Jul,1151712000000.0,Regalia,Regalia Compensatoria,Beni,1.15644315
 TGN,2011,8,Ago,08-Ago,1312156800000.0,Participacion,Participacion TGN,TGN,22.88777376
+Cochabamba,2026,10,Oct,10-Oct,1790812800000.0,Regalia,Regalia Departamental,Cochabamba,0.39179774
 Beni,2006,12,Dic,12-Dic,1164931200000.0,Regalia,Regalia Compensatoria,Beni,1.32316656
 Tarija,2024,1,Ene,01-Ene,1704067200000.0,Regalia,Regalia Departamental,Gran Chaco,4.15540323
 Tarija,2013,12,Dic,12-Dic,1385856000000.0,Regalia,Regalia Departamental,Tarija,24.36920044
+IDH,2026,11,Nov,11-Nov,1793491200000.0,IDH,IDH,IDH,52.545252
 Tarija,2017,11,Nov,11-Nov,1509494400000.0,Regalia,Regalia Departamental,Gran Chaco,7.56128055
 TGN,2021,1,Ene,01-Ene,1609459200000.0,Participacion,Participacion TGN,TGN,10.98271213
 IDH,2012,7,Jul,07-Jul,1341100800000.0,IDH,IDH,IDH,141.45845
@@ -1650,6 +1661,7 @@ IDH,2018,4,Abr,04-Abr,1522540800000.0,IDH,IDH,IDH,83.068055
 IDH,2021,4,Abr,04-Abr,1617235200000.0,IDH,IDH,IDH,65.691504
 Chuquisaca,2012,6,Jun,06-Jun,1338508800000.0,Regalia,Regalia Departamental,Chuquisaca,1.73114165
 Tarija,2014,7,Jul,07-Jul,1404172800000.0,Regalia,Regalia Departamental,Gran Chaco,20.17348221
+Tarija,2026,10,Oct,10-Oct,1790812800000.0,Regalia,Regalia Departamental,Tarija,3.56066051
 TGN,2016,6,Jun,06-Jun,1464739200000.0,Participacion,Participacion TGN,TGN,8.18664068
 IDH,2023,3,Mar,03-Mar,1677628800000.0,IDH,IDH,IDH,82.112699
 Tarija,2020,2,Feb,02-Feb,1580515200000.0,Regalia,Regalia Departamental,Gran Chaco,8.2122786
@@ -1791,6 +1803,7 @@ TGN,2014,11,Nov,11-Nov,1414800000000.0,Participacion,Participacion TGN,TGN,36.87
 Pando,2025,6,Jun,06-Jun,1748736000000.0,Regalia,Regalia Compensatoria,Pando,0.45400637
 Tarija,2010,7,Jul,07-Jul,1277942400000.0,Regalia,Regalia Departamental,Gran Chaco,7.8435225
 Tarija,2007,11,Nov,11-Nov,1193875200000.0,Regalia,Regalia Departamental,Gran Chaco,
+Chuquisaca,2026,11,Nov,11-Nov,1793491200000.0,Regalia,Regalia Departamental,Chuquisaca,3.02073567
 IDH,2020,1,Ene,01-Ene,1577836800000.0,IDH,IDH,IDH,97.936006
 Tarija,2015,9,Sep,09-Sep,1441065600000.0,Regalia,Regalia Departamental,Tarija,16.73027699
 Tarija,2008,10,Oct,10-Oct,1222819200000.0,Regalia,Regalia Departamental,Tarija,24.83632658
@@ -1941,6 +1954,7 @@ Tarija,2022,5,May,05-May,1651363200000.0,Regalia,Regalia Departamental,Tarija,6.
 TGN,2025,6,Jun,06-Jun,1748736000000.0,Participacion,Participacion TGN,TGN,8.17211472
 Pando,2022,10,Oct,10-Oct,1664582400000.0,Regalia,Regalia Compensatoria,Pando,1.16240313
 Tarija,2007,1,Ene,01-Ene,1167609600000.0,Regalia,Regalia Departamental,Tarija,15.05086406
+Tarija,2026,10,Oct,10-Oct,1790812800000.0,Regalia,Regalia Departamental,Gran Chaco,2.91926769
 Pando,2022,5,May,05-May,1651363200000.0,Regalia,Regalia Compensatoria,Pando,0.80697964
 Santa Cruz,2010,7,Jul,07-Jul,1277942400000.0,Regalia,Regalia Departamental,Santa Cruz,4.36957734
 IDH,2008,11,Nov,11-Nov,1225497600000.0,IDH,IDH,IDH,103.07508811
@@ -2086,6 +2100,7 @@ TGN,2026,1,Ene,01-Ene,1767225600000.0,Participacion,Participacion TGN,TGN,6.4354
 Pando,2016,7,Jul,07-Jul,1467331200000.0,Regalia,Regalia Compensatoria,Pando,0.17188206
 TGN,2015,11,Nov,11-Nov,1446336000000.0,Participacion,Participacion TGN,TGN,20.84676472
 IDH,2013,8,Ago,08-Ago,1375315200000.0,IDH,IDH,IDH,212.196341
+Tarija,2026,11,Nov,11-Nov,1793491200000.0,Regalia,Regalia Departamental,Gran Chaco,2.95784583
 Pando,2024,7,Jul,07-Jul,1719792000000.0,Regalia,Regalia Compensatoria,Pando,0.58117027
 Pando,2021,7,Jul,07-Jul,1625097600000.0,Regalia,Regalia Compensatoria,Pando,0.69487667
 Tarija,2021,4,Abr,04-Abr,1617235200000.0,Regalia,Regalia Departamental,Tarija,6.24139615
@@ -2174,6 +2189,7 @@ Cochabamba,2022,2,Feb,02-Feb,1643673600000.0,Regalia,Regalia Departamental,Cocha
 Chuquisaca,2018,12,Dic,12-Dic,1543622400000.0,Regalia,Regalia Departamental,Chuquisaca,4.45871203
 Tarija,2017,1,Ene,01-Ene,1483228800000.0,Regalia,Regalia Departamental,Gran Chaco,6.557742
 Beni,2008,7,Jul,07-Jul,1214870400000.0,Regalia,Regalia Compensatoria,Beni,0.0
+TGN,2026,10,Oct,10-Oct,1790812800000.0,Participacion,Participacion TGN,TGN,9.28189966
 Tarija,2015,12,Dic,12-Dic,1448928000000.0,Regalia,Regalia Departamental,Gran Chaco,12.11165109
 Beni,2012,6,Jun,06-Jun,1338508800000.0,Regalia,Regalia Compensatoria,Beni,2.75366052
 Beni,2024,6,Jun,06-Jun,1717200000000.0,Regalia,Regalia Compensatoria,Beni,1.24858297
@@ -2185,6 +2201,7 @@ Tarija,2025,6,Jun,06-Jun,1748736000000.0,Regalia,Regalia Departamental,Tarija,3.
 Cochabamba,2015,9,Sep,09-Sep,1441065600000.0,Regalia,Regalia Departamental,Cochabamba,1.49491438
 TGN,2023,12,Dic,12-Dic,1701388800000.0,Participacion,Participacion TGN,TGN,10.755288
 Pando,2008,3,Mar,03-Mar,1204329600000.0,Regalia,Regalia Compensatoria,Pando,0.91688577
+Tarija,2026,11,Nov,11-Nov,1793491200000.0,Regalia,Regalia Departamental,Tarija,3.6151449
 Tarija,2012,9,Sep,09-Sep,1346457600000.0,Regalia,Regalia Departamental,Gran Chaco,17.66679558
 Tarija,2023,7,Jul,07-Jul,1688169600000.0,Regalia,Regalia Departamental,Tarija,5.1430973
 Chuquisaca,2014,4,Abr,04-Abr,1396310400000.0,Regalia,Regalia Departamental,Chuquisaca,9.48347641
@@ -2215,6 +2232,7 @@ TGN,2016,2,Feb,02-Feb,1454284800000.0,Participacion,Participacion TGN,TGN,22.127
 IDH,2025,8,Ago,08-Ago,1754006400000.0,IDH,IDH,IDH,35.771668
 Pando,2018,5,May,05-May,1525132800000.0,Regalia,Regalia Compensatoria,Pando,0.85854796
 Pando,2012,4,Abr,04-Abr,1333238400000.0,Regalia,Regalia Compensatoria,Pando,1.60084703
+Santa Cruz,2026,10,Oct,10-Oct,1790812800000.0,Regalia,Regalia Departamental,Santa Cruz,7.23197355
 TGN,2012,7,Jul,07-Jul,1341100800000.0,Participacion,Participacion TGN,TGN,21.69674249
 Chuquisaca,2012,7,Jul,07-Jul,1341100800000.0,Regalia,Regalia Departamental,Chuquisaca,1.47070286
 Tarija,2019,1,Ene,01-Ene,1546300800000.0,Regalia,Regalia Departamental,Gran Chaco,8.08718287
